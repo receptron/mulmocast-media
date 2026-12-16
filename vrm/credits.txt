@@ -1,0 +1,10 @@
+Ani 0.6 | ShapeScript demo
+Character model based on Sendagaya_Shibu by coati
+https://hub.vroid.com/en/characters/4593660874193246717/models/1289835761881499317
+Ani character and artwork are not CC0. The model is provided for this demo. No redistribution of the Ani model.
+
+Motion capture via Sanami/open-vrma (BVH conversion by Bruce Hahne)
+https://huggingface.co/datasets/Sanami/open-vrma
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Salsa 60_11, Walk 05_01, Run 127_06, Jump 49_02, Leap 127_25, Talk 19_08, Charleston 93_08, Explain 18_08.
+CMU motion data is not for direct resale, including in converted form.
