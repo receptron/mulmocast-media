@@ -156,6 +156,23 @@ released as CC0 1.0. The prompt and seed of each file are in `prompts.json`. Ste
 | `page-turn-s1.wav` | A book page turned (ペラッ) | 3.0 s |
 | `page-turn-s3.wav` | A book page turned, a short crisp first turn (ペラッ); mulmotutor plays its first 0.39 s | 3.0 s |
 | `water-drop-s4.wav` | A water droplet into a pool (ポチャン) | 2.0 s |
+| `golf-driver-d-s5.wav` | Golf driver hitting the ball off the tee (カキーン) | 3.0 s |
+| `golf-driver-f-s10.wav` | Golf driver hitting the ball off the tee (カキーン) | 3.0 s |
+| `golf-driver-f-s11.wav` | Golf driver hitting the ball off the tee (カキーン) | 3.0 s |
+| `golf-iron-s3.wav` | Golf iron shot off the fairway (シュパッ) | 3.0 s |
+| `golf-iron-s4.wav` | Golf iron shot off the fairway (シュパッ) | 3.0 s |
+| `golf-iron-s5.wav` | Golf iron shot off the fairway (シュパッ) | 3.0 s |
+| `golf-pitch-s2.wav` | Soft golf pitch shot with a wedge | 3.0 s |
+| `golf-pitch-s4.wav` | Soft golf pitch shot with a wedge | 3.0 s |
+| `golf-pitch-s7.wav` | Soft golf pitch shot with a wedge | 3.0 s |
+| `golf-bunker-s1.wav` | Golf bunker shot, the club into the sand (ザシュッ) | 3.0 s |
+| `golf-bunker-s3.wav` | Golf bunker shot, the club into the sand (ザシュッ) | 3.0 s |
+| `golf-bunker-s6.wav` | Golf bunker shot, the club into the sand (ザシュッ) | 3.0 s |
+| `golf-putter-a-s3.wav` | Golf putter tapping the ball (コツッ) | 3.0 s |
+| `golf-putter-c-s1.wav` | Golf putter tapping the ball (コツッ) | 3.0 s |
+| `golf-cup-s14.wav` | Golf ball dropping into the cup and rattling (カラン) | 4.0 s |
+| `golf-cup-s15.wav` | Golf ball dropping into the cup and rattling (カラン) | 4.0 s |
+| `golf-cup-s7.wav` | Golf ball dropping into the cup and rattling (カラン) | 4.0 s |
 
 ## Handy picks
 
