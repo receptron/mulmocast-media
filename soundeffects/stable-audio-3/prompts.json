@@ -64,5 +64,192 @@
     "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
     "device": "cpu",
     "generated": "2026-10-18"
+  },
+  {
+    "file": "golf-driver-d-s5.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "extremely loud sharp smack of a metal driver striking a hard golf ball at full speed, explosive crack with a short metallic ring, close microphone on the tee, no voices",
+    "duration": 3,
+    "seed": 5,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-driver-f-s10.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a titanium golf driver hitting a golf ball, sharp impact crack with a bright ringing metallic ping, like an aluminum baseball bat, single hit, close-up, dry recording, no voices",
+    "duration": 3,
+    "seed": 10,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-driver-f-s11.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a titanium golf driver hitting a golf ball, sharp impact crack with a bright ringing metallic ping, like an aluminum baseball bat, single hit, close-up, dry recording, no voices",
+    "duration": 3,
+    "seed": 11,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-iron-s3.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf iron club striking a golf ball off fairway grass, one crisp click with a short thud of turf, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 3,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-iron-s4.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf iron club striking a golf ball off fairway grass, one crisp click with a short thud of turf, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 4,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-iron-s5.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf iron club striking a golf ball off fairway grass, one crisp click with a short thud of turf, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 5,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-pitch-s2.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a soft short golf pitch shot with a wedge, a gentle click of the ball and a brush of grass, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 2,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-pitch-s4.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a soft short golf pitch shot with a wedge, a gentle click of the ball and a brush of grass, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 4,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-pitch-s7.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a soft short golf pitch shot with a wedge, a gentle click of the ball and a brush of grass, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 7,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-bunker-s1.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf sand wedge shot out of a bunker, a thump into the sand and a splash of sand spraying, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 1,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-bunker-s3.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf sand wedge shot out of a bunker, a thump into the sand and a splash of sand spraying, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 3,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-bunker-s6.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf sand wedge shot out of a bunker, a thump into the sand and a splash of sand spraying, close-up, outdoors, no voices",
+    "duration": 3,
+    "seed": 6,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-putter-a-s3.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf putter softly tapping a golf ball on a putting green, one quiet dull click, single impact, close-up, dry recording, no voices",
+    "duration": 3,
+    "seed": 3,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-putter-c-s1.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a putter striking a golf ball, one soft low-pitched wooden knock, tock, single dull tap, close-up, dry recording, no voices",
+    "duration": 3,
+    "seed": 1,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-cup-s14.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf ball dropping into the plastic cup of a golf hole and rattling at the bottom, then silence, close-up, dry recording, no voices",
+    "duration": 4,
+    "seed": 14,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-cup-s15.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf ball dropping into the plastic cup of a golf hole and rattling at the bottom, then silence, close-up, dry recording, no voices",
+    "duration": 4,
+    "seed": 15,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
+  },
+  {
+    "file": "golf-cup-s7.wav",
+    "model": "stabilityai/stable-audio-3-small-sfx",
+    "prompt": "a golf ball dropping into the plastic cup of a golf hole and rattling at the bottom, then silence, close-up, dry recording, no voices",
+    "duration": 4,
+    "seed": 7,
+    "steps": 8,
+    "library": "github.com/Stability-AI/stable-audio-3 @ 77e0398",
+    "device": "cpu",
+    "generated": "2026-12-21"
   }
 ]
